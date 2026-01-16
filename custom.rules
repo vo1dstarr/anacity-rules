@@ -1,0 +1,6 @@
+# https://github.com/ytmdesktop/ytmdesktop
+# Launched with --disable-features=AudioServiceOutOfProcess
+# See https://github.com/electron/electron/issues/27581
+# I'm not sure if that changes the process name or just the name of Pipewire objects
+{ "name": "youtube-music-desktop-app", "type": "Player-Audio" }
+
